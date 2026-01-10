@@ -1,0 +1,57 @@
+/* CSS for Hacker-Themed Blog */
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+    color: #00ff00; /* Hacker green */
+    background-color: #000; /* Pure black */
+    margin: 0;
+    padding: 0;
+}
+
+.background-effect {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background: radial-gradient(circle at center, #003300, #000000);
+    animation: glitch-effect 3s infinite;
+}
+
+@keyframes glitch-effect {
+    0% { background: radial-gradient(circle at center, #003300, #000000); }
+    50% { background: radial-gradient(circle at center, #005500, #000000); }
+    100% { background: radial-gradient(circle at center, #003300, #000000); }
+}
+
+header pre {
+    color: #00ff00;
+    text-align: center;
+    margin: 0;
+    padding: 1em 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    background-color: #001100;
+    margin: 0;
+    padding: 0.5em 0;
+}
+
+nav ul li {
+    margin: 0 1em;
+}
+
+nav ul li a {
+    color: #00ff00;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main {
+    text-align: center;
+    margin-top: 2em;
+}
