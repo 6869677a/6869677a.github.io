@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Welcome to the signal · Higinio Ochoa (w0rmer)</title>
+<meta name="description" content="Rebuilt the site into a proper hacker's landing page. Press kit at /pr/, blog here, Shadow of Sakura dojo and library where the tomes are stored. A rundown of the field manuals on the shelf, 00-26 through 05-26.">
+<link rel="canonical" href="https://6869677a.github.io/blog/welcome-to-the-signal.html">
+<meta property="og:title" content="Welcome to the signal · Higinio Ochoa (w0rmer)">
+<meta property="og:description" content="Rebuilt the site into a proper hacker's landing page. Press kit at /pr/, blog here, Shadow of Sakura dojo and library where the tomes are stored. A rundown of the field manuals on the shelf, 00-26 through 05-26.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://6869677a.github.io/blog/welcome-to-the-signal.html">
+<meta property="og:image" content="https://6869677a.github.io/assets/img/blog-header.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;800;900&family=JetBrains+Mono:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="petals" aria-hidden="true"></canvas>
+<div class="gridbg" aria-hidden="true"></div>
+<div class="wrap">
+<header class="nav">
+  <a class="brand" href="../"><span class="sigil" aria-hidden="true">w0</span> w0rmer</a>
+  <nav class="navlinks" aria-label="Site">
+    <a href="../">Home</a>
+    <a href="../pr/">PR</a>
+    <a href="./" aria-current="page">Blog</a>
+    <a href="../sosdojo/">SOS Dojo</a>
+    <a href="../sosdojo/library/">Library</a>
+  </nav>
+</header>
+
+<main id="main">
+<article class="article">
+  <p class="eyebrow">Blog</p>
+  <h1>Welcome to the signal</h1>
+  <p class="byline"><time datetime="2026-12-22">2026-12-22</time> · Higinio Ochoa (w0rmer)</p>
+  <img class="heroimg" src="../assets/img/blog-header.webp" alt="Hooded figure at glowing monitors beneath falling pink sakura petals, with a pagoda and torii gate in the indigo night beyond the window" width="1792" height="1024">
+  <div class="body">
+      <p>I rebuilt this site. For a long time the front page was just my press kit, which made the whole place read like it was about me. It is not. The front page is a hacker's landing page now: research, disclosures, tools, writing, and the dojo. The <a href="../pr/">press kit still lives at /pr/</a> for anyone who needs bios and photos, the blog is here, and <a href="../sosdojo/">Shadow of Sakura has its own landing page</a> with the <a href="../sosdojo/library/">library</a> behind it.</p>
+      <p>The library is where the tomes are stored. That is my field manual series, by w0rmer[の桜], published by Shadow of Sakura, and the shelf is going to keep growing. Five volumes are up right now, and a sixth is joining them at launch. Here is what each one is.</p>
+      <h2>SOS FM 00-26, Way of the Samurai</h2>
+      <p>Volume zero, and the foundation for the rest. This is how I approach information gathering and enumeration before I touch anything. OSINT first: crt.sh, AlienVault OTX, urlscan, the Wayback Machine. Then asset discovery and the tool workflow that follows it. Scope and evidence rules run through the whole book. If it is not authorized, it does not happen.</p>
+      <h2>SOS FM 01-26, Trust Manipulation</h2>
+      <p>How people get cultivated and played. The old KGB material is in there, marked as history, because those methods did not die with the Cold War. They just changed clothes. Pretexting, fake profiles, AI voice and video scams, pig butchering, business email compromise, help desk attacks. The part that matters most is at the back: how to verify who you are really talking to, and how to report it when the approach comes.</p>
+      <h2>SOS FM 02-26, Psyop in 26</h2>
+      <p>Psychological operations, brought up to date. Target audience analysis, campaign planning, a filled in example so you can see the paperwork done right, and blank worksheets you can run yourself. It is written for the media environment we actually live in now. One rule holds through the whole manual: truthful, attributed messaging only.</p>
+      <h2>SOS FM 03-26, Counter Intel</h2>
+      <p>The defensive side of being watched. How to spot a tail and prove it instead of guessing. TSCM sweeps for rooms and vehicles, the frequencies worth knowing, equipment tiers from cheap to serious, and the signs of trackers and digital surveillance that most people walk right past.</p>
+      <h2>SOS FM 04-26, Moscow Rules, APT Defense</h2>
+      <p>The Cold War rules, translated for advanced persistent threats. Assume compromise. Layer the defense so one failure does not end the fight. Hunt playbooks, an exit strategy for when the intruder is already inside, and a pocket card at the back.</p>
+      <h2>SOS FM 05-26, Securing Your Secrets</h2>
+      <p>The newest volume, joining the shelf at launch. This one is about your credentials, because that is where most people actually get hurt. Vaults, and keeping secrets out of your notes where they do not belong. One operation, one credential boundary, so a single leak does not take everything with it. API keys, SSH keys, and TOTP seeds, handled like they matter. Canary tokens and honey credentials built into the architecture from the start, not bolted on after. Backups, rotation, revocation. And the part nobody wants to read until they need it: what to do when a secret is already exposed.</p>
+      <h2>Who is writing</h2>
+      <p>I am Higinio Ochoa, w0rmer. I have been hacking since dial-up and IRC. CabinCr3w, prison, then I came home and rebuilt on the white hat side. Sakura Samurai and the John Deere disclosures in 2021, that was us. Day job, I am CISO at Cyber Warrior Network, and I have been since July 2017, hands on. This site is the rest of it: the research, the manuals, the tools, and the writing.</p>
+      <p>He hacked the police. Now he guards the gates. That line follows me around. Honestly, it fits.</p>
+      <p>More volumes are coming for the library, and more posts here when I have something worth saying. Start with whichever manual matches your problem, and study it properly. These were written to be worked from, not skimmed.</p>
+    </div>
+    <p style="margin-top:36px"><a class="btn" href="./">← All posts</a></p>
+</article>
+</main>
+
+<footer class="footer">
+  <span>© Higinio Ochoa · w0rmer</span>
+  <span>
+    <a href="https://github.com/6869677a" target="_blank" rel="noopener noreferrer">GitHub</a> ·
+    <a href="https://www.linkedin.com/in/x0hig" target="_blank" rel="noopener noreferrer">LinkedIn</a> ·
+    <a href="https://itzhig.substack.com/" target="_blank" rel="noopener noreferrer">Substack</a>
+  </span>
+</footer>
+</div>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>
