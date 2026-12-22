@@ -26,7 +26,7 @@
         if (p.y > h + 30) { p.y = -30; p.x = Math.random() * w; }
         if (p.x < -30) p.x = w + 30; if (p.x > w + 30) p.x = -30;
         ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.r);
-        ctx.fillStyle = `rgba(255,122,184,${p.a})`;
+        ctx.fillStyle = `rgba(216,165,180,${p.a})`;
         ctx.beginPath(); ctx.ellipse(0, 0, p.s, p.s * .48, 0, 0, Math.PI * 2); ctx.fill();
         ctx.restore();
       }
