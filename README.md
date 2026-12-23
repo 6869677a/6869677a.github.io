@@ -18,10 +18,10 @@ Static GitHub Pages site. No build step: what is in this folder is what gets ser
 - `/_posts/<date>-<slug>.md` — markdown source for each post
 - `/sosdojo/` — Shadow of Sakura dojo landing page
 - `/sosdojo/library/` — the library, where the tomes are stored. Field-manual
-  PDFs in `sosdojo/library/books/`, eight volumes in place: SOS FM 00-26
-  through 07-26 (Way of the Samurai, Trust Manipulation, Psyop in 26,
+  PDFs in `sosdojo/library/books/`, nine volumes in place: SOS FM 00-26
+  through 08-26 (Way of the Samurai, Trust Manipulation, Psyop in 26,
   Counter Intel, Moscow Rules, Securing Your Secrets, The Operator's Code,
-  HUMINT), covers in `assets/img/covers/`. The shelf is meant to expand:
+  HUMINT, The Samurai Codex), covers in `assets/img/covers/`. The shelf is meant to expand:
   add new tomes here as the series grows
 - `/assets/` — shared CSS, JS, and cover art
 
