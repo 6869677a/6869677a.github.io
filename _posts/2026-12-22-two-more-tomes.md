@@ -14,13 +14,13 @@ The shelf grew today. When I wrote the welcome post this morning there were six 
 
 OPSEC as a human being. Privacy is not secrecy and OPSEC is not paranoia. The point is control of exposure: your public identity, your family boundary, the data brokers selling your address, what you paste into AI tools, and what happens when operational and real-world accounts mix. The back of the book covers recognizing elicitation, because the easiest way to lose information is still a friendly conversation.
 
-46 pages, with removal workflows, forms, drills, and a pocket card.
+47 pages, with removal workflows, forms, drills, and a pocket card.
 
 ## SOS FM 07-26, HUMINT
 
 Human intelligence, from both sides of the table. Requirements and planning, source assessment, rapport and listening, questioning, debriefing, and reporting. Elicitation gets two chapters: how it works, and how to defeat it when it is aimed at you. There is a filled in conference debrief example so you can see the paperwork done right, and blank forms at the back you can run yourself.
 
-38 pages. Read it next to 01-26 Trust Manipulation and 03-26 Counter Intel. Those three together are the people side of this series.
+39 pages. Read it next to 01-26 Trust Manipulation and 03-26 Counter Intel. Those three together are the people side of this series.
 
 ## Where to get them
 
